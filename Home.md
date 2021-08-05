@@ -4,4 +4,6 @@ Welcome to the constlib wiki!
 
 ## Index
 
-🚧 Under construction 🚧
+<div align="center">
+<img src="http://www.textfiles.com/underconstruction/ajaj0077lines_bulletsconstruction.gif"/>
+</div>
